@@ -8,23 +8,23 @@ class Claudemux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mquinnv/claudemux/releases/download/v1.5.0/claudemux_1.5.0_darwin_arm64.tar.gz"
-      sha256 "aee64a5b81fdc56469c0214620279653374d5a815f54cef69ad9ce89a021263b"
+      url "https://github.com/mquinnv/claudemux/releases/download/v1.6.0/claudemux_1.6.0_darwin_arm64.tar.gz"
+      sha256 "9e8a07f48c7bfa940581f6cd01c1dc9ddf6287cdd655dd7f7d30e1ddeddfb50d"
     end
     on_intel do
-      url "https://github.com/mquinnv/claudemux/releases/download/v1.5.0/claudemux_1.5.0_darwin_amd64.tar.gz"
-      sha256 "7a5b016f8dc81fe083bc210137edd844bfb6e800023157c15c389967db5485dd"
+      url "https://github.com/mquinnv/claudemux/releases/download/v1.6.0/claudemux_1.6.0_darwin_amd64.tar.gz"
+      sha256 "2c8d812c64130853843a1303fa491260fd398ac06580831df59efcda46ab8a14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mquinnv/claudemux/releases/download/v1.5.0/claudemux_1.5.0_linux_arm64.tar.gz"
-      sha256 "2d9783fbb3a8fe1a461cdd6bb7df410d10221f001e43feef34a2f30172a66398"
+      url "https://github.com/mquinnv/claudemux/releases/download/v1.6.0/claudemux_1.6.0_linux_arm64.tar.gz"
+      sha256 "be6f11239763dfc50f0fd08591b8ffd0a6c0f03b8b760564fe49f3aedc6d896c"
     end
     on_intel do
-      url "https://github.com/mquinnv/claudemux/releases/download/v1.5.0/claudemux_1.5.0_linux_amd64.tar.gz"
-      sha256 "59b693cc096aa69ac28fcb1a2d2a1128754a174ffe37d583bae8ba0020917bbc"
+      url "https://github.com/mquinnv/claudemux/releases/download/v1.6.0/claudemux_1.6.0_linux_amd64.tar.gz"
+      sha256 "063e1106ed859bdd880463356d7b033375d3189a34d9ec8de8f9c019422d4a56"
     end
   end
 
