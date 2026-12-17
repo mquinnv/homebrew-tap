@@ -8,23 +8,23 @@ class Ondeck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.0/ondeck_2.0.0_darwin_arm64.tar.gz"
-      sha256 "16673a40ae50b05ebab38f4f27feace5cbcf2958a9ac0cf75c85f81540fa1404"
+      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.1/ondeck_2.0.1_darwin_arm64.tar.gz"
+      sha256 "5c7c65738716afd3f954e3af48db85c56a447cf1e7a8a6208c07a231fdf87d24"
     end
     on_intel do
-      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.0/ondeck_2.0.0_darwin_amd64.tar.gz"
-      sha256 "d8e43e4902cc2b5dc8cec9d48742d395f3d4dccab15aa29f8642ac85fba6843f"
+      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.1/ondeck_2.0.1_darwin_amd64.tar.gz"
+      sha256 "02f7b0b2dd3e83191d48ac0d9d00a70b6514a2455dfbb2b169619e5fe32083fa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.0/ondeck_2.0.0_linux_arm64.tar.gz"
-      sha256 "dd99dfcbe85644b1f898fb32dbb07fe0673bdf30d7ccce13de801411d3c60247"
+      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.1/ondeck_2.0.1_linux_arm64.tar.gz"
+      sha256 "68aca9ba45733bfed2714639714f988ae302b8522ab8e8c2482a161c82185309"
     end
     on_intel do
-      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.0/ondeck_2.0.0_linux_amd64.tar.gz"
-      sha256 "018609e234c4b29433b9a41e86d619e4d0bac42cf648425cb41827cff2fa13e7"
+      url "https://github.com/mquinnv/ondeck/releases/download/v2.0.1/ondeck_2.0.1_linux_amd64.tar.gz"
+      sha256 "2a230183f4f1bcaefade505a9bcc8841a93da4f9c3546f2b943f92e01690d51d"
     end
   end
 
